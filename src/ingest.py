@@ -15,10 +15,10 @@ def load_pdf_pages( pdf_path: str | Path) -> list[dict]:
 
 if __name__ == "__main__":
     res = load_pdf_pages(Path(__file__).resolve().parent.parent/"data/sample.pdf")
-    print(len(res))
+    print("有效页数：",len(res))
     if res:
-        print(res[0]["page"])
-        print(res[0]["text"][:200])
+        print("页数：",res[0]["page"])
+        print("前200个字符:",res[0]["text"][:200])
     else:
         print("这可能是纯扫描版 PDF")
 
